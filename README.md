@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg">
-  <img src="assets/readme/banner-dark.svg" alt="Heorhii Romanenko — Software development · Embedded · Automation" width="100%">
+  <img src="assets/readme/banner-dark.svg" alt="Heorhii Romanenko — Linux · Networks · Embedded · Automation" width="100%">
 </picture>
 
 <p>
